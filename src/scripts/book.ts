@@ -162,7 +162,7 @@ function step3() {
   }).join('');
   const cur = days.find((d) => d.date === S.date);
   let times = '';
-  if (!open.length) times = '<p>No free times in the next two weeks. Call 01 234 5018 and we\'ll book you by phone.</p>';
+  if (!open.length) times = '<p>No free times in the next two weeks. Call 11111111 and we\'ll book you by phone.</p>';
   else if (!cur) times = '<p class="fixed-line">Pick a day to see the free times.</p>';
   else if (!cur.slots.length) {
     const next = days.find((d) => d.date > S.date && d.slots.length);

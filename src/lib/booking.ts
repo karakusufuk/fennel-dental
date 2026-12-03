@@ -542,7 +542,7 @@ export function toIcs(b: Booking) {
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Fennel Dental//Demo//EN', 'BEGIN:VEVENT',
     `UID:${b.id}@fennel.demo`, `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`,
     `DTSTART:${f(st)}`, `DTEND:${f(st + b.duration)}`,
-    `SUMMARY:${TREATMENT_NAMES[b.treatment]} at Fennel Dental`, `DESCRIPTION:${dn}`, 'LOCATION:[STREET]\\, Dublin 4', 'END:VEVENT', 'END:VCALENDAR',
+    `SUMMARY:${TREATMENT_NAMES[b.treatment]} at Fennel Dental`, `DESCRIPTION:${dn}`, 'LOCATION:[STREET]\\, Dublin 0', 'END:VEVENT', 'END:VCALENDAR',
   ].join('\r\n');
 }
 
